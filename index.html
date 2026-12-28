@@ -1,1 +1,374 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official personal portfolio of Md. Shamim Hossain, student at the University of Rajshahi.">
+  <title>Md. Shamim Hossain | Personal Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1120;
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    header {
+      background: #111827;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid #263247;
+    }
+
+    nav {
+      min-height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+      color: #60a5fa;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #e5e7eb;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover {
+      color: #60a5fa;
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 0;
+      color: white;
+      font-size: 25px;
+      cursor: pointer;
+    }
+
+    .hero {
+      min-height: 480px;
+      display: flex;
+      align-items: center;
+      padding: 65px 0;
+    }
+
+    .hero-content {
+      max-width: 750px;
+    }
+
+    .tag {
+      color: #60a5fa;
+      font-weight: bold;
+      letter-spacing: 2px;
+      font-size: 13px;
+    }
+
+    h1 {
+      font-size: clamp(35px, 7vw, 58px);
+      line-height: 1.2;
+      margin: 18px 0;
+      color: white;
+    }
+
+    .hero p {
+      color: #aebbd0;
+      font-size: 17px;
+      max-width: 650px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 11px 22px;
+      background: #2563eb;
+      color: white;
+      border-radius: 7px;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 65px 0;
+      scroll-margin-top: 70px;
+    }
+
+    .section-title {
+      font-size: 29px;
+      margin-bottom: 25px;
+      color: white;
+    }
+
+    .section-title span {
+      color: #60a5fa;
+    }
+
+    .card {
+      background: #111c30;
+      border: 1px solid #26364f;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      color: #93c5fd;
+      margin-bottom: 9px;
+    }
+
+    .card p {
+      color: #b8c4d6;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      padding: 9px 16px;
+      background: #172b49;
+      color: #bfdbfe;
+      border-radius: 6px;
+    }
+
+    .contact a {
+      color: #93c5fd;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      padding: 25px 0;
+      text-align: center;
+      background: #111827;
+      color: #9ca3af;
+      font-size: 14px;
+    }
+
+    @media(max-width: 700px) {
+      .menu-btn {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background: #111827;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .hero {
+        min-height: 400px;
+      }
+
+      section {
+        padding: 45px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">Shamim Hossain</div>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="tag">WELCOME TO MY PERSONAL WEBSITE</div>
+
+        <h1>Md. Shamim Hossain</h1>
+
+        <p>
+          Student at the University of Rajshahi.
+          Department of Information Science and Library Management.
+          Learning, exploring and developing new skills.
+        </p>
+
+        <a class="btn" href="#about">Discover More</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title"><span>01.</span> About Me</h2>
+
+      <div class="card">
+        <h3>Who Am I?</h3>
+        <p>
+          Hello! I am Md. Shamim Hossain.
+          I am a student of the Department of Information
+          Science and Library Management at the University
+          of Rajshahi, Bangladesh.
+
+          I am interested in learning, information management,
+          technology, education and personal development.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="container">
+      <h2 class="section-title"><span>02.</span> Education</h2>
+
+      <div class="card">
+        <h3>University of Rajshahi</h3>
+        <p>Department: Information Science and Library Management</p>
+        <p>Program: Bachelor of Honours</p>
+        <p>Session: 2025–2026</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title"><span>03.</span> Skills & Interests</h2>
+
+      <div class="card">
+        <div class="skills">
+          <span class="skill">Information Management</span>
+          <span class="skill">Academic Learning</span>
+          <span class="skill">Communication</span>
+          <span class="skill">Digital Skills</span>
+          <span class="skill">Research Interest</span>
+          <span class="skill">English Learning</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title"><span>04.</span> Projects & Activities</h2>
+
+      <div class="card">
+        <h3>Academic Activities</h3>
+        <p>
+          Academic assignments, learning activities
+          and educational projects.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Organizational Activities</h3>
+        <p>
+          Participation in university and student
+          community activities.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <div class="container">
+      <h2 class="section-title"><span>05.</span> Achievements</h2>
+
+      <div class="card">
+        <p>
+          Achievements, certificates and professional
+          development activities will be added here.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title"><span>06.</span> Contact Me</h2>
+
+      <div class="card">
+        <h3>Email</h3>
+        <p>
+          <a href="mailto:mdshamimhossain1441@gmail.com">
+            mdshamimhossain1441@gmail.com
+          </a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Md. Shamim Hossain. All Rights Reserved.</p>
+  <p>University of Rajshahi, Bangladesh</p>
+</footer>
+
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const navLinks = document.getElementById("navLinks");
+
+  menuBtn.addEventListener("click", function() {
+    navLinks.classList.toggle("show");
+  });
+
+  navLinks.querySelectorAll("a").forEach(function(link) {
+    link.addEventListener("click", function() {
+      navLinks.classList.remove("show");
+    });
+  });
+</script>
+
+</body>
+</html>
